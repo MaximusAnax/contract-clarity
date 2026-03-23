@@ -42,3 +42,6 @@ next-env.d.ts
 
 #Cursor
 .cursor
+
+# local project handoff context
+PROJECT_STATE.md
